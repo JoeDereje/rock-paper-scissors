@@ -13,36 +13,25 @@ function getComputerChoice(){
         return "scissors";
     }
 }
-//console.log(getComputerChoice());
 
 function getHumanChoice(){
     let input = prompt(("Please enter your choice:"));
     return input;
 }
-//console.log(getHumanChoice());
-
-
 
 function playRound(humanChoice, computerChoice){
     const choice = humanChoice.toLowerCase();
 
     if(choice == "rock" && computerChoice == "rock" || choice == "paper" && computerChoice == "paper" || choice == "scissors" && computerChoice == "scissors"){
-        //console.log("Even match! Try again to win!");
         return "Even match! Try again to win!";
     }
     if(choice == "rock" && computerChoice == "scissors" || choice == "paper" && computerChoice == "rock" || choice == "scissors" && computerChoice == "paper"){
-        //humanScore++;
-        //console.log("Amazing! You crushed it!");
         return "Amazing! You crushed it!";
     }
     if(choice == "rock" && computerChoice == "paper" || choice == "paper" && computerChoice == "scissors" || choice == "scissors" && computerChoice == "rock"){
-        //computerScore++;
-        //console.log("You lost! Try again!");
         return "You lost! Try again!";
     }
 }
-
-//playRound(getHumanChoice(), getComputerChoice());
 
 function playGame() {
     for(let i=0; i<5; i++){
